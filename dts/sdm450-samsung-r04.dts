@@ -23,6 +23,13 @@
 		lk2nd,pstore = <0x86100000 0x100000>;
 	};
 
+	gta2xllte-generic {
+		model = "Samsung Galaxy Tab A 10.5 (2018, LTE)";
+		compatible = "samsung,gta2xllte-eur", "qcom,sdm450", "qcom,msm8953", "lk2nd,device";
+		lk2nd,match-bootloader = "T595*";
+		lk2nd,pstore = <0x86100000 0x100000>;
+	};
+
 	// Bootloader won't continue if it can't delete some nodes from below
 	soc {
 		#address-cells = <1>;
